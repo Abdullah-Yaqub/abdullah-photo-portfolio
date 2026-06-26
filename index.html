@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdullah Photo | Premium Cinematic Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link class="styles" rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">Abdullah Photo</a>
+        <nav>
+            <ul>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Through <br><em>the lens</em>.</h1>
+            <p class="hero-subtitle">Capturing light, emotion, and the profound beauty of fleeting moments. A premium dynamic portfolio.</p>
+        </div>
+        <div class="hero-image">
+    <img src="assets/images/products/products-cover.jpg" alt="Products Portfolio Cover">
+</div>
+    </section>
+
+    <section class="portfolio-section" id="portfolio">
+        <div class="filter-controls">
+            <button class="filter-btn active" data-filter="all">All Works</button>
+            <button class="filter-btn" data-filter="products">Products</button>
+            <button class="filter-btn" data-filter="weddings">Weddings</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="coffee">Coffee</button>
+        </div>
+
+        <div class="gallery" id="gallery-grid">
+            </div>
+    </section>
+
+    <div class="lightbox" id="lightbox-modal">
+        <span class="lightbox-close" id="lightbox-close">&times;</span>
+        <button class="lightbox-nav prev" id="lightbox-prev">&#10094;</button>
+        <div class="lightbox-content">
+            <img src="" id="lightbox-img" alt="Enlarged view">
+        </div>
+        <button class="lightbox-nav next" id="lightbox-next">&#10095;</button>
+    </div>
+
+    <footer>
+        <h2>Abdullah Photo</h2>
+        <p>&copy; 2026 Abdullah Yaqob. All rights reserved.</p>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
