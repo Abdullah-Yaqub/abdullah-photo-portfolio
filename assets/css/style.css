@@ -280,6 +280,30 @@ footer p {
     margin-top: 1rem;
 }
 
+/* --- Hero Call to Action Button --- */
+.hero-cta {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 0.8rem 2.5rem;
+    background-color: transparent;
+    color: var(--accent-gold);
+    border: 1px solid var(--accent-gold);
+    border-radius: 30px;
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    text-decoration: none;
+    transition: var(--transition-smooth);
+}
+
+.hero-cta:hover {
+    background-color: var(--accent-gold);
+    color: var(--bg-color);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(196, 164, 124, 0.2);
+}
+
 /* --- Media Queries: Scaled Up Layouts --- */
 
 /* Tablets View Adjustment */
